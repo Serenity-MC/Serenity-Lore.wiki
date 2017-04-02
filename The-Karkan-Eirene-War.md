@@ -1,3 +1,5 @@
+(*Written by CaptainBloo*)
+
 ### Prewar:
 - Archan nation-state is devastated in an attack and forced to flee into the desert to escape certain death, and they become nomadic peoples. Many of them settled in the desert villages, but Archan royalty many surviving Archan nationals remained mobile
 
