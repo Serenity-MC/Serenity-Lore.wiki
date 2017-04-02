@@ -1,5 +1,5 @@
-- ** [Serenity Lore](https://github.com/techfoxis/Serenity-Lore/wiki)
-- ** General:
-- ** Terranive Related:
+- ** [Serenity Lore](https://github.com/techfoxis/Serenity-Lore/wiki) **
+- ** General: **
+- ** Terranive Related: **
   - [The Arhikk Tribe](https://github.com/techfoxis/Serenity-Lore/wiki/The-Arhikk-Tribe)
-- ** Morgath Related:
+- ** Morgath Related: **
