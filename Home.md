@@ -1,5 +1,4 @@
 # Welcome to Serenity Lore!
----
 Here you will find all things related to [Serenity](https://serenity-mc.org/) Lore! The goal of this project is to take the lore presented in the [Serenity Lore](http://serenitymc.boardhost.com/viewforum.php?id=5) section of the forums and serialize it into a easily navigable format. Any Serenity Members are encouraged to help copy lore from the forums to here!
 
 ## Guidelines: (Written by Greenviceroy)
