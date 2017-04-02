@@ -3,3 +3,4 @@
 - **Terranive Related:**
   - [The Arhikk Tribe](https://github.com/techfoxis/Serenity-Lore/wiki/The-Arhikk-Tribe)
 - **Morgath Related:**
+  - [The Karkan-Eirene War](https://github.com/techfoxis/Serenity-Lore/wiki/The-Karkan-Eirene-War)
