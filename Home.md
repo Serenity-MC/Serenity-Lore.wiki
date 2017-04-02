@@ -1,7 +1,13 @@
 # Welcome to Serenity Lore!
-Here you will find all things related to [Serenity](https://serenity-mc.org/) Lore! The goal of this project is to take the lore presented in the [Serenity Lore](http://serenitymc.boardhost.com/viewforum.php?id=5) section of the forums and serialize it into a easily navigable format. Any Serenity Members are encouraged to help copy lore from the forums to here!
+Here you will find all things related to [Serenity](https://serenity-mc.org/) Lore! The goal of this project is to take the lore presented in the [Serenity Lore](http://serenitymc.boardhost.com/viewforum.php?id=5) section of the forums and serialize it into a easily navigable format. Any Serenity Members are encouraged to help copy lore from the forums to here! Want to help? Don't know how? Check out [this](https://guides.github.com/features/mastering-markdown/) article by the guys and girls over on Github on Markdown! The Github Wiki system is explained [here](https://guides.github.com/features/wikis/#creating-your-wiki).
 
-## Guidelines: (Written by Greenviceroy)
+## Wiki Guidelines:
+- When porting lore, always give credit to the writer. 
+> Ex: (\*Written by [Author]\*) -> (*Written by Techfoxis*)
+- Ask the author's permission - via their forum post - before changing ANY content. (Minor format changes to make the lore more presentable are fine, encouraged even.)
+- Do your best to remain cohesive in the formatting of lore.
+ 
+## Lore Guidelines: (*Written by Greenviceroy*)
 - Don't post lore intentionally being offensive towards another player or group of players
 - Put time and effort into the lore and make it interesting
 - Try not to be cryptic if it's a story; only do it specifically where it needs to be cryptic
