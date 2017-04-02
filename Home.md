@@ -1,0 +1,15 @@
+# Welcome to Serenity Lore!
+---
+Here you will find all things related to [Serenity](https://serenity-mc.org/) Lore! The goal of this project is to take the lore presented in the [Serenity Lore](http://serenitymc.boardhost.com/viewforum.php?id=5) section of the forums and serialize it into a easily navigable format. Any Serenity Members are encouraged to help copy lore from the forums to here!
+
+## Guidelines: (Written by Greenviceroy)
+- Don't post lore intentionally being offensive towards another player or group of players
+- Put time and effort into the lore and make it interesting
+- Try not to be cryptic if it's a story; only do it specifically where it needs to be cryptic
+- If you have a new tale, make a new thread
+- People can add to threads with more stories or details
+- Don't plaigiarise, unless you're adding onto a story or changing a part of it; give credit where credit is due
+- Feel free to compliment other people's lore
+- Constructive criticism is okay, but be constructive; don't be rude
+- If these tales include breaking of the rules, don't think that it's okay for you to break them in-game; it's a story
+-  Have fun!
