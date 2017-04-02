@@ -13,7 +13,7 @@
   - Arhikk’s captured peoples are too many to control, and these people eventually escape controlled territories and found their own groups along the Northern border, founding Berken and Plebia
   - Some of the splinter group of the Terranivians founded Borealis
 
-### Post-War
+### Post-War:
 - Morgath grows after the war because it is in a good position of economic and political power, and many people who sought refuge from the war moved to Morgath, resulting in a population boom
 - Nomadic Archan tribes became Archan house
 - Earthquake and internal disruption shuts down many of the nations of the South, so New Portland is founded and becomes a major trade hub. However, New Portland’s governance quickly corrupts and the town collapses within a couple decades. While this doesn’t end the town entirely, a plague sweeps across the town and countryside, decimating the population of New Portland
