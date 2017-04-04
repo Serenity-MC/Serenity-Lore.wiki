@@ -1,6 +1,6 @@
 (*Written by CaptainBloo*)
 
-## **Rare Stones** of the Nether and End - *C. Blue*
+# **Rare Stones** of the Nether and End - *C. Blue*
 
 ### Netherrack:
 ---
@@ -17,5 +17,6 @@ Glowstone is a light-producing material occurring in large crystalline formation
 ### End Stone:
 ---
 End Stone is a lightweight metamaterial composed of magnesium, silicon, and oxygen. It is durable to impact because of the microstructures present within the stone, making it an excellent shock absorber. This makes it strong enough that it can be used to make large and durable structures. However, it can emit significant amounts of radiation due to the natural radioactivity of the End. End Stone has no observed supernatural properties, but is still highly sought-after for occult purposes. However, some report auditory and visual hallucinations when in the presence of End Stone, and others swear that it seems to bend or alter the properties of space and time around it. Furthermore, it seems to be able to float despite being heavier than air, and has been observed spreading like a plant of fungus, corrupting the area around it by distorting reality. It is clear that End Stone must be studied further to protect against possible widespread corruption of our Overworld and its organisms.
+
 ---
 This lore was written in book form by CaptainBloo. All credit goes to him.
