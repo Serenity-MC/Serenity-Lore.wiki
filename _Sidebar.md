@@ -1,6 +1,12 @@
-- **[Serenity Lore](https://github.com/techfoxis/Serenity-Lore/wiki)**
+## **[Serenity Lore](https://github.com/techfoxis/Serenity-Lore/wiki)**
+---
 - **General:**
+  - *The Scientific Journals of C. Blue*
+    - [Rare Stones of the Nether and the End](https://github.com/Serenity-MC/Serenity-Lore/wiki/Rare-Stones-of-the-Nether-and-End)
+    - [Pigmen: *Orgin and Analysis*](https://github.com/Serenity-MC/Serenity-Lore/wiki/Pigmen:-Origins-and-Analysis)
+---
 - **Terranive Related:**
   - [The Arhikk Tribe](https://github.com/techfoxis/Serenity-Lore/wiki/The-Arhikk-Tribe)
+---
 - **Morgath Related:**
   - [The Karkan-Eirene War](https://github.com/techfoxis/Serenity-Lore/wiki/The-Karkan-Eirene-War)
