@@ -1,11 +1,11 @@
-###The Triple Alliance
+### The Triple Alliance
 
 As the Urgashoites and Catams began to take back the land captured by the Kadamite forces (see https://github.com/Serenity-MC/Serenity-Lore/wiki/The-Arhikk-Tribe), talks began of forming a political union between the two groups. At the same time, around 124 years ago, several Plebian sailors landed on the shores of the Tundra. This Plebian group quickly allied themselves with the Urgo-Catams. They recognized the banner of the Arhikks (now the Kadamites) as the same one that had tried to raid their city in previous centuries. The three-way alliance quickly established dominance over the western half of the tundra continent. It is important to note, that at this point, the time lag of the sailing trip between Plebia and the Tundra nearly totally cut the Plebian settler group off from their homeland.
 
 The politics of who was to rule what quickly became muddy. Despite the talks of union, the arrival of the Plebs threw a massive wrench in the works. After several years of discussion, the leader of the Catams, Shonip, proposed a new form of government, that would prevent another emperor such as Kadami.
 
 
-###The Snake and the Infant Nation
+### The Snake and the Infant Nation
 
 The leaders of the three nations were to form a three person council to rule the land. That council was to rule the three lands by majority vote, only to be overturned by the people themselves. A document outlining this new government system was drafted by the leader of the Urgashoites, Kihhai. The land, named after an ancient Plebian legend, was called Terranive, the Land of the Snow.
 
@@ -22,7 +22,7 @@ The Morgathian Honor Guard (only a 24 in number, the full army having stayed beh
 Shonip and the Plebian Captain, Podalenu, realizing what was happening, rushed into the fray, trying to sway soldiers to their side. Eventually, they pulled about two hundred soldiers out of Kihhai's force of five hundred. Uniting with the Morgs and other nations, the alliance drove Kihhai from the city, banishing him from Terranive.
 
 
-###Rebuilding
+### Rebuilding
 After making a horrific first impression on the world, Shonip and Podalenu worked to rebuild what they could of their image, the document Kihhai had produced, known as the Codex, was found to be severely flawed, and was quickly replaced with the Articles of Cooperation, written by Podalenu. The opening in the Senate was filled by one of the Allies in the Battle of Terranive, King Timmmitai of Bergdorf.
 
 The infant Terranive struggled to make its mark on the world in the coming decades. It's army was decimated after the battle, and the Kadamites even began to retake some land. Contact with mainland Plebia was all but extinct at this point. Yet Democracy flourished.
