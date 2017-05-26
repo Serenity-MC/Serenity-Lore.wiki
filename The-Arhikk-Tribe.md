@@ -6,6 +6,6 @@ The Arhikk's were once a peaceful small tribe. They were nomads in the far north
 
 ### The Fall of the Arhikk's:
 ---
-After many decades of this heated relationship, the Kadamite rule began to dwindle due to a combination of general sterility (due to the gender imbalance), rebellion, and fail conquests against the Urgashoites. With every Kamaite defeat, however, the Urgashoites flourished. Most of the Terranivans today are decendents from Urgashoe.
+After many centuries of this heated relationship, the Kadamite rule began to dwindle due to a combination of general sterility (due to the gender imbalance), rebellion, and fail conquests against the Urgashoites. With every Kamaite defeat, however, the Urgashoites flourished. Most of the Terranivans today are decendents from Urgashoe.
 
 Today, tales of the great King Urgashoe ring around the world. His people spread far and wide, colonizing the forested land of Borealis and making contact with the Far Tribes of Pleb. The last remaining Kadamic Arhikk, hikkairu, died many years ago. The ruins of the Castle Kadami can be found to the East of Titan to this day.
