@@ -22,7 +22,7 @@ The Morgathian Honor Guard (only a 24 in number, the full army having stayed beh
 Shonip and the Plebian Captain, Podalenu, realizing what was happening, rushed into the fray, trying to sway soldiers to their side. Eventually, they pulled about two hundred soldiers out of Kihhai's force of five hundred. Uniting with the Morgs and other nations, the alliance drove Kihhai from the city, banishing him from Terranive.
 
 
-### Rebuilding
+### Reconstruction
 After making a horrific first impression on the world, Shonip and Podalenu worked to rebuild what they could of their image, the document Kihhai had produced, known as the Codex, was found to be severely flawed, and was quickly replaced with the Articles of Cooperation, written by Podalenu. The opening in the Senate was filled by one of the Allies in the Battle of Terranive, King Timmmitai of Bergdorf.
 
 The infant Terranive struggled to make its mark on the world in the coming decades. It's army was decimated after the battle, and the Kadamites even began to retake some land. Contact with mainland Plebia was all but extinct at this point. Yet Democracy flourished.
