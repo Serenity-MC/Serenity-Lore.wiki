@@ -6,7 +6,7 @@
 ---
 **Terranive:**
 - [The Arhikk Tribe](https://github.com/techfoxis/Serenity-Lore/wiki/The-Arhikk-Tribe)
-- [The History of Berken-Plebia](https://github.com/Serenity-MC/Serenity-Lore/wiki/The-History-of-Plebia)
+- [The History of Berken-Plebia](https://github.com/Serenity-MC/Serenity-Lore/wiki/The-History-of-Berken-Plebia)
 - [The Rise of Terranive](https://github.com/Serenity-MC/Serenity-Lore/wiki/The-Rise-of-Terranive)
 ---
 **Morgath:**
