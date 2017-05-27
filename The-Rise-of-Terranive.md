@@ -11,7 +11,7 @@ The leaders of the three nations were to form a three person council to rule the
 
 News of this new nation spread like wildfire threw the south and west, but was blocked from spreading to the North and East by the remaining Kadamites. Representatives from various nations, including the King of Morgath himself, came to witness the event. Yet there was a snake in their midst.
 
-King Kihhai had been bribed by the Kadamite King years earlier. His attempts at union with the Catams were secretly a plot for the Kadamites to retake control of the continent. Kihhai was promised governorship over the West once he handed the united Kingdom over to the Kadamites. The Plebian Contact, and then Shonip's suggestion of democracy disrupted his ploy, yet he had a new one.
+King Kihhai of Terranive had been bribed by the Kadamite King years earlier. His attempts at union with the Catams were secretly a plot for the Kadamites to retake control of the continent. Kihhai was promised governorship over the West once he handed the united Kingdom over to the Kadamites. The Plebian Contact, and then Shonip's suggestion of democracy disrupted his ploy, yet he had a new one.
 
 The first meeting of the "Senate" of Terranive hosted many world leaders. As the meeting droned on, Kihhai became increasingly hostile toward his guests. After being insulted to his face by Kihhai, a Morgathian, Zormerus Orial, charged the Senator-King. Whipping out a knife, King Kihhai ran the morg through. Outraged, the rest of the Morgathians, let by their King whipped themselves into a fury, as Kihhai announced that the Morgs had tried to assassinate him.
 
