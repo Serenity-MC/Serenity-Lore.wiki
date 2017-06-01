@@ -3,7 +3,6 @@
 - *The Scientific Journals of C. Blue*
   - [Rare Stones of the Nether and the End](https://github.com/Serenity-MC/Serenity-Lore/wiki/Rare-Stones-of-the-Nether-and-End)
   - [Pigmen: *Orgin and Analysis*](https://github.com/Serenity-MC/Serenity-Lore/wiki/Pigmen:-Origins-and-Analysis)
-  - [The Loreian Alliance](https://github.com/Serenity-MC/Serenity-Lore/wiki/The-Loreian-Alliance)
 ---
 **Terranive:**
 - [The Arhikk Tribe](https://github.com/techfoxis/Serenity-Lore/wiki/The-Arhikk-Tribe)
