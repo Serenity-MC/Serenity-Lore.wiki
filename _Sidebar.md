@@ -12,3 +12,5 @@
 **Morgath:**
 - [The Karkan-Eirene War](https://github.com/techfoxis/Serenity-Lore/wiki/The-Karkan-Eirene-War)
 - [The Karkan Rebellion](https://github.com/Serenity-MC/Serenity-Lore/wiki/The-Karkan-Rebellion)
+- Morgath: *A History*
+  - [The Sublime Lights](https://github.com/Serenity-MC/Serenity-Lore/wiki/The-Sublime-Lights)
