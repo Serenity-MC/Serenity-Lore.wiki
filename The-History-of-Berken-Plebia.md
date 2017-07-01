@@ -6,7 +6,7 @@ The Plebians are said to be one of the most ancient peoples in the world. No one
 
 Yet other accounts, seemingly unrelated, place their historical homeland in a lush jungle, which was invaded by the "Conqueror", at which point they fled. Some historians believe they have discovered the ruins of the jungle village, with platforms constructed around trees. This theory seems to line up nicely with Eirenian Accounts of a great, but ancient, conqueror King in that area.
 
-As these two accounts seem so different, and the latter is far more detailed, several historians have posited that what we now call the people of Plebia were, at one point, two separate groups which merged at some point in the past.
+As these two accounts seem so different, and the latter is far more detailed, several historians have posited that what we now call the people of Plebia were, at one point, two separate groups which merged at some point in the past, or migrated more than once.
 
 At any rate, the people of the tribes of Plebia, at the time of their discovery were primitive, yet prosperous. They worshipped a pantheon of gods and spirits. Although the religion hasn’t spread far beyond their island chain, Berkenian records report the land to be full of magic and mysticism. There are accounts of miracles: talking statues deep in caves, a tree which seems to watch over the plants that grow beneath its bows, a temple on a hill capable of endowing normal materials with extraordinary properties.
 
